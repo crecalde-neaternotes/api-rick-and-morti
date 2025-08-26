@@ -1,4 +1,14 @@
 <script setup>
+import { defineProps } from 'vue';
+
+const props = defineProps({
+  character: {
+    type: Object,
+    required: true
+  }
+  
+});
+
 </script>
 
 <template>
